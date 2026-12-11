@@ -1,0 +1,20 @@
+[
+  {
+    "clientId": "C102",
+    "period": "2026-06",
+    "status": "COMPLETED",
+    "distributedAmount": 4606.24
+  },
+  {
+    "clientId": "C113",
+    "period": "2026-04",
+    "status": "PENDING",
+    "distributedAmount": 3234
+  },
+  {
+    "clientId": "C120",
+    "period": "2026-06",
+    "status": "FAILED",
+    "distributedAmount": 0
+  }
+]

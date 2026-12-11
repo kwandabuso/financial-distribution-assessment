@@ -1,0 +1,486 @@
+[
+  {
+    "description": "  As a client support user\n  I want to retrieve a distribution by client ID and period\n  So that I can view the correct distribution status and amount",
+    "elements": [
+      {
+        "description": "",
+        "id": "retrieve-client-distribution-status;retrieve-a-recorded-distribution-with-its-complete-response-contract",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Retrieve a recorded distribution with its complete response contract",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 98056400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "the local distribution API is available",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 131880999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I request the distribution for client \"C102\" and period \"2026-06\"",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14798600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the HTTP response code should be 200",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1402799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "the JSON response should identify client \"C102\", period \"2026-06\", status \"COMPLETED\", and amount 4606.24",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8442399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 42734599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@distribution-status",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "retrieve-client-distribution-status;retrieve-a-recorded-distribution-with-its-complete-response-contract",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Retrieve a recorded distribution with its complete response contract",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 57387600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "the local distribution API is available",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 80490299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I request the distribution for client \"C113\" and period \"2026-04\"",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17884100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the HTTP response code should be 200",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 355300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "the JSON response should identify client \"C113\", period \"2026-04\", status \"PENDING\", and amount 3234",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8659799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 10002000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@distribution-status",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "retrieve-client-distribution-status;retrieve-a-recorded-distribution-with-its-complete-response-contract",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Retrieve a recorded distribution with its complete response contract",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 42339300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "the local distribution API is available",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 86022399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I request the distribution for client \"C120\" and period \"2026-06\"",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7720500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the HTTP response code should be 200",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 202800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "the JSON response should identify client \"C120\", period \"2026-06\", status \"FAILED\", and amount 0",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1508899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1541799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@distribution-status",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "retrieve-client-distribution-status;reject-an-unknown-client",
+        "keyword": "Scenario",
+        "line": 23,
+        "name": "Reject an unknown client",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 7211400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "the local distribution API is available",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13921800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "I request the distribution for client \"INVALID\" and period \"2026-06\"",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13364199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 25,
+            "name": "the HTTP response code should be 404",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 206000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "the JSON error should be \"Client not found\"",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1787800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1595299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@distribution-status",
+            "line": 1
+          },
+          {
+            "name": "@smoke",
+            "line": 22
+          },
+          {
+            "name": "@negative",
+            "line": 22
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "retrieve-client-distribution-status;reject-a-missing-period",
+        "keyword": "Scenario",
+        "line": 29,
+        "name": "Reject a missing period",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1391700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "the local distribution API is available",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5699500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "I request the distribution for client \"C102\" without a period",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5070899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "the HTTP response code should be 400",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 157299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "the JSON error should be \"Period is required exactly once\"",
+            "match": {
+              "location": "tests\\regression\\step-definitions\\distribution.steps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3261399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1707599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@distribution-status",
+            "line": 1
+          },
+          {
+            "name": "@negative",
+            "line": 28
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "retrieve-client-distribution-status",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Retrieve client distribution status",
+    "tags": [
+      {
+        "name": "@regression",
+        "line": 1
+      },
+      {
+        "name": "@distribution-status",
+        "line": 1
+      }
+    ],
+    "uri": "tests\\regression\\distribution-status.feature"
+  }
+]

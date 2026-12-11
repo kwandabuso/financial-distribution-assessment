@@ -1,0 +1,29 @@
+{
+  "name": "financial-distribution-qa",
+  "version": "1.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "task1": "node scripts/run-validation.mjs",
+    "task1:validate": "node scripts/run-validation.mjs --no-xlsx",
+    "task1:test": "node --test",
+    "task3": "node scripts/run-regression.js",
+    "test:smoke": "npm run task3 -- --tags @smoke",
+    "test:dry-run": "npm run task3 -- --dry-run",
+    "start": "node src/mocks/server.js",
+    "test": "npm run task1:test && npm run task3",
+    "validate:all": "npm run task1 && npm test",
+    "format": "prettier --write \"**/*.{js,mjs,cjs,json,md}\"",
+    "task3:mock-check": "node scripts/mock-smoke.js"
+  },
+  "dependencies": {
+    "exceljs": "4.4.0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "11.3.0",
+    "playwright": "1.55.0",
+    "prettier": "3.6.2"
+  }
+}

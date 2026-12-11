@@ -1,0 +1,6 @@
+"Type","Count","Client IDs"
+"Potential rounding discrepancy","1","C002"
+"Missing distribution","1","C005"
+"Duplicate distribution","1","C007"
+"Negative amount mismatch","1","C011"
+"Unexpected distribution","1","C013"

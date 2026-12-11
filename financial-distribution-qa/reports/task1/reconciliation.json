@@ -1,0 +1,242 @@
+{
+  "rows": [
+    {
+      "id": "C001",
+      "name": "Client A",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "2",
+      "outputLines": "2",
+      "expected": 9800,
+      "recalculated": 9800,
+      "actual": 9800,
+      "difference": 0,
+      "issues": []
+    },
+    {
+      "id": "C002",
+      "name": "Client B",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "3",
+      "outputLines": "3",
+      "expected": 5145.74,
+      "recalculated": 5145.74,
+      "actual": 5145.73,
+      "difference": -0.01,
+      "issues": [
+        "Potential rounding discrepancy"
+      ]
+    },
+    {
+      "id": "C003",
+      "name": "Client C",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "4",
+      "outputLines": "4",
+      "expected": 857.5,
+      "recalculated": 857.5,
+      "actual": 857.5,
+      "difference": 0,
+      "issues": []
+    },
+    {
+      "id": "C004",
+      "name": "Client D",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "5",
+      "outputLines": "5",
+      "expected": 12093.3,
+      "recalculated": 12093.3,
+      "actual": 12093.3,
+      "difference": 0,
+      "issues": []
+    },
+    {
+      "id": "C005",
+      "name": "Client E",
+      "sourceCount": 1,
+      "outputCount": 0,
+      "sourceLines": "6",
+      "outputLines": "",
+      "expected": 2940,
+      "recalculated": 2940,
+      "actual": null,
+      "difference": -2940,
+      "issues": [
+        "Missing distribution"
+      ]
+    },
+    {
+      "id": "C006",
+      "name": "Client F",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "7",
+      "outputLines": "6",
+      "expected": 979.99,
+      "recalculated": 979.99,
+      "actual": 979.99,
+      "difference": 0,
+      "issues": []
+    },
+    {
+      "id": "C007",
+      "name": "Client G",
+      "sourceCount": 1,
+      "outputCount": 2,
+      "sourceLines": "8",
+      "outputLines": "7, 8",
+      "expected": 44100,
+      "recalculated": 44100,
+      "actual": 88200,
+      "difference": 44100,
+      "issues": [
+        "Duplicate distribution"
+      ]
+    },
+    {
+      "id": "C008",
+      "name": "Client H",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "9",
+      "outputLines": "9",
+      "expected": 147,
+      "recalculated": 147,
+      "actual": 147,
+      "difference": 0,
+      "issues": []
+    },
+    {
+      "id": "C009",
+      "name": "Client I",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "10",
+      "outputLines": "10",
+      "expected": 2450.49,
+      "recalculated": 2450.49,
+      "actual": 2450.49,
+      "difference": 0,
+      "issues": []
+    },
+    {
+      "id": "C010",
+      "name": "Client J",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "11",
+      "outputLines": "11",
+      "expected": 7622.21,
+      "recalculated": 7622.21,
+      "actual": 7622.21,
+      "difference": 0,
+      "issues": []
+    },
+    {
+      "id": "C011",
+      "name": "Client K",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "12",
+      "outputLines": "12",
+      "expected": -196,
+      "recalculated": -196,
+      "actual": 0,
+      "difference": 196,
+      "issues": [
+        "Negative amount mismatch"
+      ]
+    },
+    {
+      "id": "C012",
+      "name": "Client L",
+      "sourceCount": 1,
+      "outputCount": 1,
+      "sourceLines": "13",
+      "outputLines": "13",
+      "expected": 5880,
+      "recalculated": 5880,
+      "actual": 5880,
+      "difference": 0,
+      "issues": []
+    },
+    {
+      "id": "C013",
+      "name": "Client M",
+      "sourceCount": 0,
+      "outputCount": 1,
+      "sourceLines": "",
+      "outputLines": "14",
+      "expected": null,
+      "recalculated": null,
+      "actual": 320,
+      "difference": 320,
+      "issues": [
+        "Unexpected distribution"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "type": "Potential rounding discrepancy",
+      "id": "C002",
+      "sourceLines": "3",
+      "outputLines": "3"
+    },
+    {
+      "type": "Missing distribution",
+      "id": "C005",
+      "sourceLines": "6",
+      "outputLines": ""
+    },
+    {
+      "type": "Duplicate distribution",
+      "id": "C007",
+      "sourceLines": "8",
+      "outputLines": "7, 8"
+    },
+    {
+      "type": "Negative amount mismatch",
+      "id": "C011",
+      "sourceLines": "12",
+      "outputLines": "12"
+    },
+    {
+      "type": "Unexpected distribution",
+      "id": "C013",
+      "sourceLines": "",
+      "outputLines": "14"
+    }
+  ],
+  "summary": [
+    {
+      "type": "Potential rounding discrepancy",
+      "count": 1,
+      "clients": "C002"
+    },
+    {
+      "type": "Missing distribution",
+      "count": 1,
+      "clients": "C005"
+    },
+    {
+      "type": "Duplicate distribution",
+      "count": 1,
+      "clients": "C007"
+    },
+    {
+      "type": "Negative amount mismatch",
+      "count": 1,
+      "clients": "C011"
+    },
+    {
+      "type": "Unexpected distribution",
+      "count": 1,
+      "clients": "C013"
+    }
+  ]
+}
